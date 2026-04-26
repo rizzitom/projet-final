@@ -255,26 +255,26 @@ public class Jeu implements Serializable {
     private void creerCarte() {
         Zone z1 = creerZone("Z1", "le Couloir des Veilleurs",
                 "Un couloir sombre. Une ombre silencieuse semble vous attendre.",
-                "Couloir.jpg");
+                "couloir_veilleurs.png");
         Zone z2 = creerZone("Z2", "la Grande Salle du Trone",
                 "Une salle centrale avec un trone ferme et une porte orientee vers l'est.",
-                "GrandeSalle.jpg");
+                "grande_salle_trone.png");
         Zone z3 = creerZone("Z3", "le Laboratoire d'Alchimie",
                 "Des fioles couvrent les tables. Une odeur etrange flotte dans l'air.",
-                "SalleDePotions.jpg");
+                "labo_alchimie.png");
         Zone z4 = creerZone("Z4", "la Bibliotheque Arcanique",
                 "Des grimoires anciens sont ranges du sol au plafond.",
-                "Escalier.jpg");
+                "bibliotheque_arcanique.png");
         Zone z5 = creerZone("Z5", "les Cachots Oublies",
                 "Des cellules vides entourent un vieux coffre grave de runes.",
-                "SalleAManger.jpg");
+                "cachots_oublies.png");
         Zone z6 = creerZone("Z6", "le Sanctuaire du Portail",
                 "Un portail ancien attend d'etre active par les trois artefacts.",
-                "GrandeSalle.jpg");
+                "sanctuaire_portail.png");
         Zone z7 = creerZone("Z7", "l'Abime Corrompu",
                 "Le sol s'effondre sous vos pieds. Il est impossible de remonter.",
-                "Couloir.jpg");
-
+                "abime_corrompu.png");
+        
         z1.ajouteSortie(Direction.EST, z2, true, true, true, "");
         z2.ajouteSortie(Direction.OUEST, z1, true, true, true, "");
         z2.ajouteSortie(Direction.NORD, z3, true, true, true, "");
